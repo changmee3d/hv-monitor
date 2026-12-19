@@ -1,9 +1,9 @@
 {
- "version": "0.5",
- "build": 5,
- "size": 1468288,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5_b5.signed.bin",
- "sha256": "1993ba87aff5f4d3dcb80000a1868fa60c391caf3ec808e3329660e556f1a388",
+ "version": "0.5.1",
+ "build": 6,
+ "size": 1468304,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.1_b6.signed.bin",
+ "sha256": "e993c745ccf559b0a0e1aad694e36eb50d7c8a6d7cc015386dfc171f3998a22f",
  "date": "2026-12-19",
- "notes": "เวอร์ชันแรกที่อัปเดตผ่าน WiFi ได้ · หน้าข้อมูลเครื่อง · เสียงเตือน"
+ "notes": "จัดหน้าตั้งค่าใหม่ ตัวหนังสือไม่ล้นขอบจอ"
 }
