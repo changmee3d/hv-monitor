@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>อัปเดตเฟิร์มแวร์ HV Monitor · ช่างหมี 3D</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+:root{--bg:#0A0E13;--panel:#121922;--line:#1F2A36;--txt:#E8EEF4;--dim:#8A9AAB;--cyan:#2DD4BF;--orange:#F07A2A;--amber:#F5B43C}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+.brand{color:var(--orange);font-weight:700;letter-spacing:.02em}
+h1{font-size:28px;margin:4px 0 6px}h2{font-size:20px;margin:0 0 10px}
+p.lead{color:var(--dim);margin:0 0 22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+.ver{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}.ver b{font-size:26px;color:var(--cyan);font-family:ui-monospace,monospace}
+.ver span{color:var(--dim)}
+ol{padding-left:22px;margin:8px 0}li{margin:6px 0}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;background:#0F2A22;color:#4ADE80;margin-left:6px;vertical-align:middle}
+.warn{background:#241B0C;border:1px solid #3A2E16;color:var(--amber);border-radius:10px;padding:10px 14px;font-size:15px}
+esp-web-install-button button{font:inherit}
+esp-web-install-button:not(:defined) [slot=unsupported],esp-web-install-button:not(:defined) [slot=not-allowed]{display:none}
+.btn{display:inline-block;background:var(--cyan);color:#0A0E13;font-weight:700;border:0;border-radius:12px;padding:12px 22px;font-size:17px;cursor:pointer}
+.muted{color:var(--dim);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-family:ui-monospace,monospace;color:var(--cyan);white-space:nowrap;width:90px}
+</style>
+</head>
+<body><main>
+<img src="logo.png" alt="ช่างหมี 3D" style="height:52px;display:block;margin-bottom:10px">
+<h1>อัปเดตเฟิร์มแวร์ HV Monitor</h1>
+<p class="lead">จอแสดงแบตไฮบริดสำหรับ Toyota Prius Gen3 (2010–2015)</p>
+
+<div class="card"><div class="ver"><span>เวอร์ชันล่าสุด</span><b id="v">…</b><span id="d"></span></div>
+<div id="n" class="muted"></div></div>
+
+<div class="card">
+<h2>วิธีที่ 1: อัปเดตผ่าน WiFi <span class="tag">แนะนำ</span></h2>
+<ol>
+<li>เสียบจอไว้ในรถ เปิดรถ แล้วกดปุ่มบนจอ (สั้น ๆ) ไปจนถึงหน้า <b>“ข้อมูลเครื่อง”</b></li>
+<li><b>กดปุ่มค้าง 1 วินาที</b> เพื่อเข้าโหมดอัปเดต</li>
+<li>ครั้งแรก: สแกน QR บนจอด้วยกล้องมือถือ หน้าตั้งค่าจะเปิดขึ้น เลือกชื่อฮอตสปอตของมือถือ ใส่รหัส แล้วกดบันทึก</li>
+<li>เปิดฮอตสปอตในมือถือ (ใช้เน็ตมือถือ) จอจะต่อเองและเช็กเวอร์ชันใหม่</li>
+<li>ถ้ามีเวอร์ชันใหม่ <b>กดปุ่มค้าง</b> เพื่อติดตั้ง รอประมาณ 1 นาที จอจะเริ่มใหม่เอง</li>
+</ol>
+<p class="muted">iPhone: ตั้งค่า › ฮอตสปอตส่วนบุคคล › เปิด “เพิ่มความเข้ากันได้สูงสุด” (จอใช้ WiFi 2.4 GHz)<br>
+จอตรวจลายเซ็นของไฟล์ทุกครั้ง ถ้าไฟดับหรือเน็ตหลุดระหว่างติดตั้ง จอจะใช้เวอร์ชันเดิมต่อได้ตามปกติ</p>
+</div>
+
+<div class="card">
+<h2>วิธีที่ 2: ผ่านสาย USB-C กับคอมพิวเตอร์</h2>
+<p class="muted" style="margin-top:0">ใช้เมื่ออัปเดตผ่าน WiFi ไม่ได้ ต้องใช้ Chrome หรือ Edge บนคอมพิวเตอร์ (Mac / Windows)</p>
+<ol>
+<li>ถอดจอออกจากรถ แล้วต่อสาย USB-C (สายที่ส่งข้อมูลได้) เข้ากับคอมพิวเตอร์</li>
+<li>กดปุ่มด้านล่าง เลือกพอร์ต <b>CP2102 / usbserial</b> แล้วกด Install</li>
+<li>รอจนขึ้นว่าเสร็จ แล้วถอดสาย</li>
+</ol>
+<esp-web-install-button manifest="web/manifest.json">
+  <button slot="activate" class="btn">ติดตั้งเฟิร์มแวร์ผ่านสาย USB</button>
+  <span slot="unsupported" class="warn">เบราว์เซอร์นี้ใช้ไม่ได้ กรุณาเปิดหน้านี้ด้วย Chrome หรือ Edge บนคอมพิวเตอร์</span>
+  <span slot="not-allowed" class="warn">ต้องเปิดผ่าน https เท่านั้น</span>
+</esp-web-install-button>
+<p class="muted">Windows ไม่เจอพอร์ต: ติดตั้งไดรเวอร์ CP210x จาก Silicon Labs · การตั้งค่าในจอ (WiFi, การหมุนจอ) ยังอยู่ครบ</p>
+</div>
+
+<div class="card"><h2>ประวัติเวอร์ชัน</h2><table id="h"><tr><td colspan="2" class="muted">กำลังโหลด…</td></tr></table></div>
+<p class="muted">ติดต่อ / แจ้งปัญหา: เพจ ช่างหมี 3D · ข้อมูลรถจาก OBDb (CC BY-SA 4.0)</p>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('fw/manifest.json',{cache:'no-store'}).then(r=>r.json()).then(m=>{
+  document.getElementById('v').textContent='v'+m.version;
+  document.getElementById('d').textContent=m.date?('ออกเมื่อ '+m.date):'';
+  document.getElementById('n').textContent=m.notes||'';
+}).catch(()=>{document.getElementById('v').textContent='-'});
+fetch('releases.json',{cache:'no-store'}).then(r=>r.json()).then(l=>{
+  document.getElementById('h').innerHTML=l.map(r=>`<tr><td>v${esc(r.version)}</td><td>${esc(r.date)}<br><span class="muted">${esc(r.notes)}</span></td></tr>`).join('');
+}).catch(()=>{document.getElementById('h').innerHTML='<tr><td colspan="2" class="muted">ยังไม่มีข้อมูล</td></tr>'});
+</script>
+</body></html>

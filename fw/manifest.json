@@ -1,0 +1,9 @@
+{
+ "version": "0.5",
+ "build": 5,
+ "size": 1468288,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5_b5.signed.bin",
+ "sha256": "1993ba87aff5f4d3dcb80000a1868fa60c391caf3ec808e3329660e556f1a388",
+ "date": "2026-12-19",
+ "notes": "เวอร์ชันแรกที่อัปเดตผ่าน WiFi ได้ · หน้าข้อมูลเครื่อง · เสียงเตือน"
+}
