@@ -1,9 +1,9 @@
 {
- "version": "0.5.6",
- "build": 11,
- "size": 1497024,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.6_b11.signed.bin",
- "sha256": "75c0fb00587fe612a80a5115572ca4bb4d37f31085bee15741930dd4e5ea4342",
+ "version": "0.6.0",
+ "build": 12,
+ "size": 1502352,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.0_b12.signed.bin",
+ "sha256": "0ce059ed3ae007c3f2ea99013e49b4ddbcdb8dc5d50252e532984b777800012a",
  "date": "2026-12-21",
- "notes": "โหมดช่าง: เมนูสแกนกล่อง Body + ทดสอบสั่งล็อก/ปลดล็อกประตู (ทดลอง)"
+ "notes": "ล็อกประตูอัตโนมัติ (ล็อกที่ 20 กม./ชม. ปลดล็อกเมื่อเข้า P) ตั้งได้ในหน้าตั้งค่า"
 }
