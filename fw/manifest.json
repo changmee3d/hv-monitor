@@ -1,9 +1,9 @@
 {
- "version": "0.6.2",
- "build": 14,
- "size": 1525776,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.2_b14.signed.bin",
- "sha256": "ca9fe419e40938056ae175ba30c768b98d936c6e30274c7f28b5d6f63e9becc8",
+ "version": "0.6.3",
+ "build": 15,
+ "size": 1529248,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.3_b15.signed.bin",
+ "sha256": "b55694b9417cb3c8fd89b49fd41bd0bf3d4d1fe8aa0fef4215b4dba8d6d53978",
  "date": "2026-12-21",
- "notes": "โหมดช่าง: หน้าค่าตั้งกล่อง Body ทีละบิต (ลองหาเสียงติ๊ดตอนล็อก/ปลดล็อก มีปุ่มคืนค่าเดิม)"
+ "notes": "ใหม่: เสียงติ๊ดตอนล็อก/ปลดล็อก จากบัซเซอร์ของรถเอง ตั้งได้ในหน้าตั้งค่ารถ"
 }
