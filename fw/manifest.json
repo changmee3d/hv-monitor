@@ -1,9 +1,9 @@
 {
- "version": "0.5.4",
- "build": 9,
- "size": 1468896,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.4_b9.signed.bin",
- "sha256": "02babac17c25b85b732b6da016f24ae0dee1eb730159ba8f329c37567ae36c55",
+ "version": "0.5.5",
+ "build": 10,
+ "size": 1488672,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.5_b10.signed.bin",
+ "sha256": "36b9c3a77e0ea72eade1eb551a54634fddca13a9f48ab7673fc03ade28144aee",
  "date": "2026-12-21",
- "notes": "จอตื่นเองตอนสตาร์ตรถหลังจากหลับ"
+ "notes": "โหมดช่าง: สแกนกล่อง Body (อ่านอย่างเดียว) เพื่อเตรียมเมนูล็อกประตูอัตโนมัติ"
 }
