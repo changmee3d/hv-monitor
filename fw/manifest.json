@@ -1,9 +1,9 @@
 {
- "version": "0.5.1",
- "build": 6,
- "size": 1468304,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.1_b6.signed.bin",
- "sha256": "e993c745ccf559b0a0e1aad694e36eb50d7c8a6d7cc015386dfc171f3998a22f",
- "date": "2026-12-19",
- "notes": "จัดหน้าตั้งค่าใหม่ ตัวหนังสือไม่ล้นขอบจอ"
+ "version": "0.5.3",
+ "build": 8,
+ "size": 1468880,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.3_b8.signed.bin",
+ "sha256": "a5f9ff0cf0fdb4ae89c1508058af1bbbd7f57c662c91e946ba4331f4ff918982",
+ "date": "2026-12-21",
+ "notes": "จอดับเองหลังดับรถ แม้สาย CAN ยังมีสัญญาณ"
 }
