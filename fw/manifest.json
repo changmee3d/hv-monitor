@@ -1,9 +1,9 @@
 {
- "version": "0.6.3",
- "build": 15,
- "size": 1529248,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.3_b15.signed.bin",
- "sha256": "b55694b9417cb3c8fd89b49fd41bd0bf3d4d1fe8aa0fef4215b4dba8d6d53978",
+ "version": "0.6.4",
+ "build": 16,
+ "size": 1530064,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.4_b16.signed.bin",
+ "sha256": "1fb3bf53f3037dcab37bbbd86e69ae5de511b3a2840a8380770bb7783c8f8b54",
  "date": "2026-12-21",
- "notes": "ใหม่: เสียงติ๊ดตอนล็อก/ปลดล็อก จากบัซเซอร์ของรถเอง ตั้งได้ในหน้าตั้งค่ารถ"
+ "notes": "เสียงติ๊ดตอนล็อก: ลองเขียนค่าหลายแบบ และโชว์รหัสที่รถตอบ"
 }
