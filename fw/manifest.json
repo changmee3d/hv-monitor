@@ -1,9 +1,9 @@
 {
- "version": "0.5.3",
- "build": 8,
- "size": 1468880,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.3_b8.signed.bin",
- "sha256": "a5f9ff0cf0fdb4ae89c1508058af1bbbd7f57c662c91e946ba4331f4ff918982",
+ "version": "0.5.4",
+ "build": 9,
+ "size": 1468896,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.5.4_b9.signed.bin",
+ "sha256": "02babac17c25b85b732b6da016f24ae0dee1eb730159ba8f329c37567ae36c55",
  "date": "2026-12-21",
- "notes": "จอดับเองหลังดับรถ แม้สาย CAN ยังมีสัญญาณ"
+ "notes": "จอตื่นเองตอนสตาร์ตรถหลังจากหลับ"
 }
