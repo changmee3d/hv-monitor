@@ -1,9 +1,9 @@
 {
- "version": "0.6.10",
- "build": 22,
- "size": 1550432,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.10_b22.signed.bin",
- "sha256": "cb8f525eea70f363b3beb7cf7b377e521beb4f7ff6e9f380b93874306f5f4b43",
+ "version": "0.6.12",
+ "build": 24,
+ "size": 1587616,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.12_b24.signed.bin",
+ "sha256": "b843a466386313e48f510fc4156ac247e14bee8d2f9db09d2a4c397745675b2e",
  "date": "2026-12-22",
- "notes": "แก้ล็อก/ปลดล็อกประตูอัตโนมัติที่สลับกัน"
+ "notes": "สั่งพัดลมแบตไฮบริดตามอุณหภูมิที่ตั้ง รอบเครื่องที่หน้าภาพรวม และหน้าปั๊มน้ำกับเบรก"
 }
