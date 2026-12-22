@@ -1,9 +1,9 @@
 {
- "version": "0.6.9",
- "build": 21,
- "size": 1550096,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.9_b21.signed.bin",
- "sha256": "477b14d946cfd32ba7606a7f1905c532f3251a16e649848d10f00b986fb1f923",
+ "version": "0.6.10",
+ "build": 22,
+ "size": 1550432,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.10_b22.signed.bin",
+ "sha256": "cb8f525eea70f363b3beb7cf7b377e521beb4f7ff6e9f380b93874306f5f4b43",
  "date": "2026-12-22",
- "notes": "เข้า P แล้วส่งปลดล็อกซ้ำ และจอบอกว่ารถรับคำสั่งหรือไม่"
+ "notes": "แก้ล็อก/ปลดล็อกประตูอัตโนมัติที่สลับกัน"
 }
