@@ -1,9 +1,9 @@
 {
- "version": "0.6.13",
- "build": 25,
- "size": 1611008,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.13_b25.signed.bin",
- "sha256": "3f6224ffe710717d62ab657910df9ea40b93faf1fccbc09cd01756af04b63dfe",
+ "version": "0.6.14",
+ "build": 26,
+ "size": 1611360,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.14_b26.signed.bin",
+ "sha256": "74fb201faaa08330f1655bab7fb751de5f354930557db5a2799d67d08c7856d8",
  "date": "2026-12-22",
- "notes": "แรงดันเบรก ABS และโค้ดปัญหาระบบเบรกจากรถจริง และโหมดช่างหาค่าปั๊มน้ำเครื่องยนต์"
+ "notes": "รอบปั๊มน้ำเครื่องยนต์ (รอยืนยันกับรถ) และแรงดันเบรก ABS ขึ้นทันทีไม่ต้องเหยียบเบรกก่อน"
 }
