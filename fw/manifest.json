@@ -1,9 +1,9 @@
 {
- "version": "0.6.14",
- "build": 26,
- "size": 1611360,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.14_b26.signed.bin",
- "sha256": "74fb201faaa08330f1655bab7fb751de5f354930557db5a2799d67d08c7856d8",
+ "version": "0.6.15",
+ "build": 27,
+ "size": 1614064,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.15_b27.signed.bin",
+ "sha256": "8efed9296737427b7b07e1cb7d14cc4d1970139fe785047364d36dabb3401049",
  "date": "2026-12-22",
- "notes": "รอบปั๊มน้ำเครื่องยนต์ (รอยืนยันกับรถ) และแรงดันเบรก ABS ขึ้นทันทีไม่ต้องเหยียบเบรกก่อน"
+ "notes": "ล็อกประตูอัตโนมัติเลือกให้ปลดล็อกตอนปิดรถได้ แทนตอนเข้า P"
 }
