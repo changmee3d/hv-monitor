@@ -1,9 +1,9 @@
 {
- "version": "0.6.7",
- "build": 19,
- "size": 1544656,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.7_b19.signed.bin",
- "sha256": "9a5ce43f3c86a2971c3e9f53e724d803bb577e4eb1bd74d511b522b50e59067d",
+ "version": "0.6.9",
+ "build": 21,
+ "size": 1550096,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.9_b21.signed.bin",
+ "sha256": "477b14d946cfd32ba7606a7f1905c532f3251a16e649848d10f00b986fb1f923",
  "date": "2026-12-22",
- "notes": "โหมดช่าง: ทดสอบคำสั่งประตูทีละตัว (หาคำสั่งปลดล็อกทุกบาน)"
+ "notes": "เข้า P แล้วส่งปลดล็อกซ้ำ และจอบอกว่ารถรับคำสั่งหรือไม่"
 }
