@@ -1,9 +1,9 @@
 {
- "version": "0.6.5",
- "build": 17,
- "size": 1530736,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.5_b17.signed.bin",
- "sha256": "139b76741752731af042f2ee64f38339cf3132957264a8dba59b0b903abf5439",
- "date": "2026-12-21",
- "notes": "โหมดช่าง: หน้าสลับบิตลองเขียนหลายความยาว (LID 14)"
+ "version": "0.6.7",
+ "build": 19,
+ "size": 1544656,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.7_b19.signed.bin",
+ "sha256": "9a5ce43f3c86a2971c3e9f53e724d803bb577e4eb1bd74d511b522b50e59067d",
+ "date": "2026-12-22",
+ "notes": "โหมดช่าง: ทดสอบคำสั่งประตูทีละตัว (หาคำสั่งปลดล็อกทุกบาน)"
 }
