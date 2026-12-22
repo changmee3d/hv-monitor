@@ -1,9 +1,9 @@
 {
- "version": "0.6.12",
- "build": 24,
- "size": 1587616,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.12_b24.signed.bin",
- "sha256": "b843a466386313e48f510fc4156ac247e14bee8d2f9db09d2a4c397745675b2e",
+ "version": "0.6.13",
+ "build": 25,
+ "size": 1611008,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.13_b25.signed.bin",
+ "sha256": "3f6224ffe710717d62ab657910df9ea40b93faf1fccbc09cd01756af04b63dfe",
  "date": "2026-12-22",
- "notes": "สั่งพัดลมแบตไฮบริดตามอุณหภูมิที่ตั้ง รอบเครื่องที่หน้าภาพรวม และหน้าปั๊มน้ำกับเบรก"
+ "notes": "แรงดันเบรก ABS และโค้ดปัญหาระบบเบรกจากรถจริง และโหมดช่างหาค่าปั๊มน้ำเครื่องยนต์"
 }
