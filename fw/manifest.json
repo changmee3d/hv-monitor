@@ -1,9 +1,9 @@
 {
- "version": "0.6.21",
- "build": 33,
- "size": 1687856,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.21_b33.signed.bin",
- "sha256": "f3dbd64c76563580a9c6667493d30140e38c1db5b23d39d8ee29b99981e4f735",
+ "version": "0.6.22",
+ "build": 34,
+ "size": 1689120,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.22_b34.signed.bin",
+ "sha256": "d36dd2faa28111cd5660dc7719a9397293f362d567b741fddfad64b39c96f885",
  "date": "2026-12-23",
- "notes": "เตรียมระบบใบอนุญาตประจำเครื่อง (ยังไม่ล็อก) ใช้งานเหมือนเดิม"
+ "notes": "ล็อกเฟิร์มแวร์ให้ใช้ได้เฉพาะเครื่องของ ช่างหมี 3D ที่มีใบอนุญาต"
 }
