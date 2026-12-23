@@ -1,9 +1,9 @@
 {
- "version": "0.6.18",
- "build": 30,
- "size": 1651664,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.18_b30.signed.bin",
- "sha256": "4e9795024e95141bd38f290f2907ede8c9aba90018d5b6aaadd57436fe78ed56",
+ "version": "0.6.19",
+ "build": 31,
+ "size": 1670080,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.19_b31.signed.bin",
+ "sha256": "9388c05928c03d66cf2bd7f109fdc19b9459a3bdbc51953f1746c6eab5ebf070",
  "date": "2026-12-23",
- "notes": "จอหรี่เองตามไฟหน้ารถ และหน้าเช็กระยะ นับกิโลจากเลขไมล์จริงถึงรอบน้ำมันเครื่อง ล้างพัดลมแบต และน้ำมันเกียร์"
+ "notes": "หน้าตรวจสุขภาพรถ เช็ก 6 ข้อในหน้าเดียว พร้อมนับการจุดระเบิดพลาดแต่ละสูบ และบอกว่าลบโค้ดมากี่กิโลแล้ว"
 }
