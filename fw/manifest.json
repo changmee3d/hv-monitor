@@ -1,9 +1,9 @@
 {
- "version": "0.6.19",
- "build": 31,
- "size": 1670080,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.19_b31.signed.bin",
- "sha256": "9388c05928c03d66cf2bd7f109fdc19b9459a3bdbc51953f1746c6eab5ebf070",
+ "version": "0.6.20",
+ "build": 32,
+ "size": 1678336,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.20_b32.signed.bin",
+ "sha256": "b1e776315c3d184b4597e6015deae9e835127bc60c179e01bc6185232ab6f7e9",
  "date": "2026-12-23",
- "notes": "หน้าตรวจสุขภาพรถ เช็ก 6 ข้อในหน้าเดียว พร้อมนับการจุดระเบิดพลาดแต่ละสูบ และบอกว่าลบโค้ดมากี่กิโลแล้ว"
+ "notes": "เพิ่มหน้าแอร์: ดูแรงดันน้ำยา ความเย็นคอยล์ รอบคอมแอร์ อุณหภูมิในรถและนอกรถ"
 }
