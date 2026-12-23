@@ -1,9 +1,9 @@
 {
- "version": "0.6.20",
- "build": 32,
- "size": 1678336,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.20_b32.signed.bin",
- "sha256": "b1e776315c3d184b4597e6015deae9e835127bc60c179e01bc6185232ab6f7e9",
+ "version": "0.6.21",
+ "build": 33,
+ "size": 1687856,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.21_b33.signed.bin",
+ "sha256": "f3dbd64c76563580a9c6667493d30140e38c1db5b23d39d8ee29b99981e4f735",
  "date": "2026-12-23",
- "notes": "เพิ่มหน้าแอร์: ดูแรงดันน้ำยา ความเย็นคอยล์ รอบคอมแอร์ อุณหภูมิในรถและนอกรถ"
+ "notes": "เตรียมระบบใบอนุญาตประจำเครื่อง (ยังไม่ล็อก) ใช้งานเหมือนเดิม"
 }
