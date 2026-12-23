@@ -1,9 +1,9 @@
 {
- "version": "0.6.22",
- "build": 34,
- "size": 1689120,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.22_b34.signed.bin",
- "sha256": "d36dd2faa28111cd5660dc7719a9397293f362d567b741fddfad64b39c96f885",
+ "version": "0.6.24",
+ "build": 36,
+ "size": 1748752,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.24_b36.signed.bin",
+ "sha256": "09b66bef4fb7d72a9674a375a5d31ff1b8513281406c8c7120dd24a93d4af99f",
  "date": "2026-12-23",
- "notes": "ล็อกเฟิร์มแวร์ให้ใช้ได้เฉพาะเครื่องของ ช่างหมี 3D ที่มีใบอนุญาต"
+ "notes": "หน้าใหม่ 3 หน้า: วิวรถ (ภาพจำลองตอนขับ) รอบคัน และลมยาง (รุ่นทดลอง) · หน้าสรุปหลังดับรถบอกน้ำมันที่ใช้และ กม./ลิตร · อุณหภูมิมอเตอร์ในเกียร์"
 }
