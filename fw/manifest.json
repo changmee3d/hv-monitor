@@ -1,9 +1,9 @@
 {
- "version": "0.6.16",
- "build": 28,
- "size": 1621760,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.16_b28.signed.bin",
- "sha256": "f4184b862246135c3a42134c4aa77034948108cacc9a2ebbf3b870634f109cbb",
- "date": "2026-12-22",
- "notes": "ต่อจอกับคอมพิวเตอร์ด้วยสาย USB-C เพื่ออ่านค่าจากรถได้ (อ่านอย่างเดียว)"
+ "version": "0.6.17",
+ "build": 29,
+ "size": 1628528,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.17_b29.signed.bin",
+ "sha256": "4fff9308256e3e724ceb7db21be7401c4dd672905de4bbb81225704eeffb3fed",
+ "date": "2026-12-23",
+ "notes": "โหมดช่าง: ให้ Mac อ่านค่าจากรถผ่าน Wi-Fi ได้ (อ่านอย่างเดียว)"
 }
