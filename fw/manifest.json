@@ -1,9 +1,9 @@
 {
- "version": "0.6.24",
- "build": 36,
- "size": 1748752,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.24_b36.signed.bin",
- "sha256": "09b66bef4fb7d72a9674a375a5d31ff1b8513281406c8c7120dd24a93d4af99f",
+ "version": "0.6.25",
+ "build": 37,
+ "size": 1772368,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.25_b37.signed.bin",
+ "sha256": "540bfb1333dbfaa9da98468fd3ec5f29d0b1c26027e1b5daf36f8c396c725d41",
  "date": "2026-12-23",
- "notes": "หน้าใหม่ 3 หน้า: วิวรถ (ภาพจำลองตอนขับ) รอบคัน และลมยาง (รุ่นทดลอง) · หน้าสรุปหลังดับรถบอกน้ำมันที่ใช้และ กม./ลิตร · อุณหภูมิมอเตอร์ในเกียร์"
+ "notes": "หน้าวิวรถวาดใหม่เป็นทรง Prius Gen3 และเลือกสีรถได้ 8 สีในหน้าตั้งค่า"
 }
