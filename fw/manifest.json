@@ -1,9 +1,9 @@
 {
- "version": "0.6.33",
- "build": 45,
- "size": 1926160,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.33_b45.signed.bin",
- "sha256": "fcbd3b52aa5daeae28aa465b105cb169a847f19355452014f4a1abba285f7d6e",
+ "version": "0.6.34",
+ "build": 46,
+ "size": 1923392,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.34_b46.signed.bin",
+ "sha256": "83ea8411be9e944c1e37c9c3346b3eba478890caec837603fa3a64185ee03561",
  "date": "2026-12-24",
- "notes": "รถดังติ๊ดเมื่อล็อก/ปลดล็อกจากกุญแจตอนดับรถด้วย (เปิดใช้ในหน้าตั้งค่า) และอัปเดตไม่ผ่านจะลองใหม่เองหนึ่งครั้ง"
+ "notes": "เสียงติ๊ดของรถสั้นลง ปลดล็อกดังแยกเป็น 2 ครั้ง และเลือกจังหวะเสียงเองได้ในโหมดช่าง"
 }
