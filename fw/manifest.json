@@ -1,9 +1,9 @@
 {
- "version": "0.6.31",
- "build": 43,
- "size": 1918768,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.31_b43.signed.bin",
- "sha256": "bff29fd1b639d5ba6cea73d0e06ccc33e0a3c40b751b9eebc29ba9e6bf582d48",
+ "version": "0.6.32",
+ "build": 44,
+ "size": 1926016,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.32_b44.signed.bin",
+ "sha256": "da0457c14590492d4be6fd6c27dde7313fa8cdda9738f878c1b3c6433e16ae5c",
  "date": "2026-12-24",
- "notes": "กดปุ่มสองครั้งเร็ว ๆ = ย้อนกลับหน้าเดิม กดครั้งเดียว = หน้าถัดไปเหมือนเดิม"
+ "notes": "ไฟฉุกเฉินกะพริบเองตอนถอย และเสียงบี๊บของรถตอนจอล็อก/ปลดล็อกประตู เปิดใช้ได้ในหน้าตั้งค่า"
 }
