@@ -1,9 +1,9 @@
 {
- "version": "0.6.28",
- "build": 40,
- "size": 1816992,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.28_b40.signed.bin",
- "sha256": "c2b7796e8bb16367da0679e7350735fa0ac2235cb9f2f37664e943e03e45e072",
- "date": "2026-12-23",
- "notes": "หน้าวิวรถ: ถนนโค้งน้อยลงและเลี้ยวนุ่มขึ้น ไม่หักเกินวงเลี้ยวของรถ"
+ "version": "0.6.29",
+ "build": 41,
+ "size": 1870032,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.29_b41.signed.bin",
+ "sha256": "ed9448594775d428079fa083bdcadebb717c2d875603f224a399103d52a63729",
+ "date": "2026-12-24",
+ "notes": "ดูค่าบนจอแอนดรอยด์หรือมือถือผ่าน Wi-Fi (ตัวทดลอง ปิดไว้ก่อน เปิดเองในหน้าตั้งค่ารถ)"
 }
