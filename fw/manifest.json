@@ -1,9 +1,9 @@
 {
- "version": "0.6.34",
- "build": 46,
- "size": 1923392,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.34_b46.signed.bin",
- "sha256": "83ea8411be9e944c1e37c9c3346b3eba478890caec837603fa3a64185ee03561",
+ "version": "0.6.35",
+ "build": 47,
+ "size": 1927872,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.35_b47.signed.bin",
+ "sha256": "a94c08cfdf369eff914bbcbc0789be8c6a2537958b6d2a31fb2f48612e33ccf6",
  "date": "2026-12-24",
- "notes": "เสียงติ๊ดของรถสั้นลง ปลดล็อกดังแยกเป็น 2 ครั้ง และเลือกจังหวะเสียงเองได้ในโหมดช่าง"
+ "notes": "ปรับปรุงระบบภายใน"
 }
