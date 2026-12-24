@@ -1,9 +1,9 @@
 {
- "version": "0.6.29",
- "build": 41,
- "size": 1870032,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.29_b41.signed.bin",
- "sha256": "ed9448594775d428079fa083bdcadebb717c2d875603f224a399103d52a63729",
+ "version": "0.6.30",
+ "build": 42,
+ "size": 1915568,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.30_b42.signed.bin",
+ "sha256": "a8782eeb58e9546ac14581cf2b4daffad54c8e6892a893bd5f5229e28cddebf1",
  "date": "2026-12-24",
- "notes": "ดูค่าบนจอแอนดรอยด์หรือมือถือผ่าน Wi-Fi (ตัวทดลอง ปิดไว้ก่อน เปิดเองในหน้าตั้งค่ารถ)"
+ "notes": "หน้าเว็บผ่าน Wi-Fi มีหน้าวิวรถ 3 มิติแล้ว"
 }
