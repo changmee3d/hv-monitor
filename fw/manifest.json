@@ -1,9 +1,9 @@
 {
- "version": "0.6.38",
- "build": 50,
- "size": 1930624,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.38_b50.signed.bin",
- "sha256": "8c8102e63836402b57d5e7e90ea60e43c275043f28a9fa7d91b9101dacb6592f",
+ "version": "0.6.40",
+ "build": 52,
+ "size": 1931728,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.40_b52.signed.bin",
+ "sha256": "48ba18a9105674f4f51e216efb730d53562b0ab5722785610619dd8b734be894",
  "date": "2026-12-25",
- "notes": "ปรับปรุงระบบภายใน"
+ "notes": "เปิดประตูแล้วจอขึ้นหน้าวิวรถเองจากทุกหน้า"
 }
