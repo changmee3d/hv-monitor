@@ -1,9 +1,9 @@
 {
- "version": "0.6.41",
- "build": 53,
- "size": 1931968,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.41_b53.signed.bin",
- "sha256": "aec8884a2cfbf9ae44762ba4bec365e942b7a3fa474b1c6f7ea5337fadf30f89",
+ "version": "0.6.43",
+ "build": 55,
+ "size": 1953328,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.43_b55.signed.bin",
+ "sha256": "0296a321bde07332f2d88e50b5ade60c73b77df507e929c109d62e3a2a6b7ab3",
  "date": "2026-12-25",
- "notes": "ไฟตอนล็อก/ปลดล็อก เลือกให้ไฟหน้าติดพร้อมไฟหรี่ได้"
+ "notes": "ปรับปรุงระบบภายใน"
 }
