@@ -1,9 +1,9 @@
 {
- "version": "0.6.40",
- "build": 52,
- "size": 1931728,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.40_b52.signed.bin",
- "sha256": "48ba18a9105674f4f51e216efb730d53562b0ab5722785610619dd8b734be894",
+ "version": "0.6.41",
+ "build": 53,
+ "size": 1931968,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.41_b53.signed.bin",
+ "sha256": "aec8884a2cfbf9ae44762ba4bec365e942b7a3fa474b1c6f7ea5337fadf30f89",
  "date": "2026-12-25",
- "notes": "เปิดประตูแล้วจอขึ้นหน้าวิวรถเองจากทุกหน้า"
+ "notes": "ไฟตอนล็อก/ปลดล็อก เลือกให้ไฟหน้าติดพร้อมไฟหรี่ได้"
 }
