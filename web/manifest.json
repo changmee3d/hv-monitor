@@ -1,25 +1,25 @@
 {
  "name": "HV Monitor (ช่างหมี 3D)",
- "version": "0.6.45",
+ "version": "0.6.46",
  "new_install_prompt_erase": false,
  "builds": [
   {
    "chipFamily": "ESP32",
    "parts": [
     {
-     "path": "0.6.45/bootloader.bin",
+     "path": "0.6.46/bootloader.bin",
      "offset": 4096
     },
     {
-     "path": "0.6.45/partitions.bin",
+     "path": "0.6.46/partitions.bin",
      "offset": 32768
     },
     {
-     "path": "0.6.45/boot_app0.bin",
+     "path": "0.6.46/boot_app0.bin",
      "offset": 57344
     },
     {
-     "path": "0.6.45/app.bin",
+     "path": "0.6.46/app.bin",
      "offset": 65536
     }
    ]
