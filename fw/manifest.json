@@ -1,9 +1,9 @@
 {
- "version": "0.6.51",
- "build": 63,
- "size": 1721072,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.51_b63.signed.bin",
- "sha256": "7fdd8ad867e27ad04c11714c8cfa3fa18c2dfbc95c37c3537491f5f8f3f3a366",
+ "version": "0.6.52",
+ "build": 64,
+ "size": 1725584,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.52_b64.signed.bin",
+ "sha256": "30d2b9260d5915d72740e173958b7230d1e4acc36b63deb7faa7c3e85aad7360",
  "date": "2026-12-26",
  "notes": "ปรับปรุงระบบภายใน"
 }
