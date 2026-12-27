@@ -1,9 +1,10 @@
 {
- "version": "0.6.53",
- "build": 65,
- "size": 1734016,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.53_b65.signed.bin",
- "sha256": "659d1fb152af6b5f25db620f45f395cb52de90b92c7b7550db3bc68b5048b78d",
- "date": "2026-12-26",
- "notes": "ปรับปรุงระบบภายใน"
+ "version": "0.6.55",
+ "build": 67,
+ "size": 1737584,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.55_b67.signed.bin",
+ "sha256": "8135a0af64887aecb86c5bcf02deb954a334182de46e0fda97d6fa99e68448e5",
+ "packed": 1135257,
+ "date": "2026-12-27",
+ "notes": "ล็อกประตูอัตโนมัติ: มีคนขึ้นลงระหว่างทาง ล็อกให้อีกครั้ง"
 }
