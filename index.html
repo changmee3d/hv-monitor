@@ -53,6 +53,7 @@ td:first-child{font-family:ui-monospace,monospace;color:var(--cyan);white-space:
 <ol>
 <li>ถอดจอออกจากรถ แล้วต่อสาย USB-C (สายที่ส่งข้อมูลได้) เข้ากับคอมพิวเตอร์</li>
 <li>กดปุ่มด้านล่าง เลือกพอร์ต <b>CP2102 / usbserial</b> แล้วกด Install</li>
+<li>ถ้าถามว่า <b>Erase device</b> <b>อย่าติ๊ก</b> กด Next ได้เลย (ถ้าติ๊ก ค่าที่ตั้งไว้กับใบอนุญาตของจอจะหาย จอจะใช้งานไม่ได้)</li>
 <li>รอจนขึ้นว่าเสร็จ แล้วถอดสาย</li>
 </ol>
 <esp-web-install-button manifest="web/manifest.json">
@@ -60,7 +61,7 @@ td:first-child{font-family:ui-monospace,monospace;color:var(--cyan);white-space:
   <span slot="unsupported" class="warn">เบราว์เซอร์นี้ใช้ไม่ได้ กรุณาเปิดหน้านี้ด้วย Chrome หรือ Edge บนคอมพิวเตอร์</span>
   <span slot="not-allowed" class="warn">ต้องเปิดผ่าน https เท่านั้น</span>
 </esp-web-install-button>
-<p class="muted">Windows ไม่เจอพอร์ต: ติดตั้งไดรเวอร์ CP210x จาก Silicon Labs · การตั้งค่าในจอ (WiFi, การหมุนจอ) ยังอยู่ครบ</p>
+<p class="muted">Windows ไม่เจอพอร์ต: ติดตั้งไดรเวอร์ CP210x จาก Silicon Labs · ถ้าไม่ติ๊ก Erase device การตั้งค่าในจอยังอยู่ครบ</p>
 </div>
 
 <div class="card"><h2>ประวัติเวอร์ชัน</h2><table id="h"><tr><td colspan="2" class="muted">กำลังโหลด…</td></tr></table></div>
