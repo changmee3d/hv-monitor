@@ -1,7 +1,7 @@
 {
  "name": "HV Monitor (ช่างหมี 3D)",
  "version": "0.6.60",
- "new_install_prompt_erase": false,
+ "new_install_prompt_erase": true,
  "builds": [
   {
    "chipFamily": "ESP32",
