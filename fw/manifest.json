@@ -1,10 +1,10 @@
 {
- "version": "0.6.63",
- "build": 75,
- "size": 1807248,
- "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.63_b75.signed.bin",
- "sha256": "82a435a56b795bfc89f27628e13cce37f2ebb67431cef0cbb3e9551eca901939",
- "packed": 1175084,
- "date": "2026-12-27",
- "notes": "ปรับปรุงระบบภายใน"
+ "version": "0.6.64",
+ "build": 76,
+ "size": 1811056,
+ "url": "https://changmee3d.github.io/hv-monitor/fw/hv_monitor_0.6.64_b76.signed.bin",
+ "sha256": "19b37f143e1811d642f3bd02e4d0d84af21c82f51fcd989fdd81eae4c446c691",
+ "packed": 1177415,
+ "date": "2026-12-28",
+ "notes": "คำเตือนบล็อกแบตแม่นขึ้น ไม่ขึ้นเต็มจอแล้ว · เสียงเข็มขัดฝั่งคนนั่ง ปิดได้ถูกฝั่ง"
 }
