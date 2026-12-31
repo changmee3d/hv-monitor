@@ -1,10 +1,10 @@
 {
- "version": "0.6.74",
- "build": 86,
- "size": 1916912,
- "url": "https://changmee3d.github.io/hv-monitor/pcb/fw/hv_monitor_pcb_0.6.74_b86.signed.bin",
- "sha256": "ed46a7b5ce2bced43be9bc2ad93379b20591d2c508bf058e47f5cab566decff9",
- "packed": 1232498,
+ "version": "0.6.75",
+ "build": 87,
+ "size": 1921520,
+ "url": "https://changmee3d.github.io/hv-monitor/pcb/fw/hv_monitor_pcb_0.6.75_b87.signed.bin",
+ "sha256": "a4b6aa9a23ef707dacae399fab3d8c64f6cf554b49a0f8dddcf3ebda2d504454",
+ "packed": 1236135,
  "date": "2026-12-31",
  "notes": "ปรับปรุงระบบภายใน",
  "hw": "pcb"
